@@ -29,7 +29,7 @@
 
 UnitFlow AI is an intelligent API testing platform that automates the process of generating API test cases, executing them, validating responses, and producing AI-generated analysis reports.
 
-Instead of manually writing dozens of API test scenarios, users simply provide an API endpoint along with request details. UnitFlow AI automatically creates meaningful test cases using Large Language Models (LLMs), executes them, validates responses, generates insightful reports, and stores everything securely in the cloud.
+Instead of manually writing dozens of API test scenarios, users simply provide an API endpoint along with request details. UnitFlow AI automatically creates meaningful test cases, executes them, validates responses, generates insightful reports using Large Language Models (LLMs), and stores everything securely in the cloud.
 
 The platform is built using a modern cloud-native architecture powered by React, FastAPI, Supabase PostgreSQL, Supabase Storage, and Groq LLM.
 
